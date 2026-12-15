@@ -1,0 +1,5 @@
+:HL["/portafolio-motos-v2/_next/static/chunks/14t5hiqkpil6j.css","style"]
+:HL["/portafolio-motos-v2/media/brand/jn-logo-claro.svg","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
+0:{"b":"5dWBkiBv564o7yR5S7oif","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
